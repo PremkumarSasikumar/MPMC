@@ -175,7 +175,6 @@ while (1)
 ```
 
 ## Circuit Connections
-![Uploading image.png…]()
 
 
 ### Slot 1 Pushbutton
@@ -337,6 +336,8 @@ This makes it easy to understand and test the parking-control logic without requ
 ---
 
 ## Expected Output
+
+<img width="1192" height="570" alt="WhatsApp Image 2026-12-02 at 10 54 17 AM" src="https://github.com/user-attachments/assets/dda74841-6b5e-4d82-b838-df613359e445" />
 
 ### Initially – Both Slots Available
 
